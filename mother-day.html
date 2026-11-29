@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#2e0838">
+<title>روز مادر مبارک 💐</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#2e0838;--rose:#ff5d8f;--pink:#ffb3cf;--gold:#ffd98a;--mint:#7fe3c8;--cream:#fff4ea;--ff:Vazirmatn,Tahoma,"Segoe UI",sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html,body{margin:0;height:100%;overflow:hidden;font-family:var(--ff);color:var(--cream);background:var(--plum)}
+.bg{position:fixed;inset:0;background:linear-gradient(160deg,#2e0838 0%,#65186b 45%,#c2386f 100%);overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(55px);opacity:.5;animation:drift 12s ease-in-out infinite alternate}
+.b1{width:55vmax;height:55vmax;background:#ff5d8f;top:-18vmax;right:-14vmax}
+.b2{width:48vmax;height:48vmax;background:#7b3fe4;bottom:-16vmax;left:-14vmax;animation-delay:-4s}
+.b3{width:30vmax;height:30vmax;background:#ffd98a;top:38%;left:30%;opacity:.22;animation-delay:-8s}
+@keyframes drift{to{transform:translate(6vmax,-5vmax) scale(1.18)}}
+#fx{position:fixed;inset:0;z-index:30;pointer-events:none}
+.dots{position:fixed;top:max(14px,env(safe-area-inset-top));left:0;right:0;display:flex;justify-content:center;gap:8px;z-index:25;pointer-events:none}
+.dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25);transition:.4s}
+.dots i.on{background:var(--gold);box-shadow:0 0 10px var(--gold);width:22px;border-radius:6px}
+.scene{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:50px 20px max(22px,env(safe-area-inset-bottom));opacity:0;pointer-events:none;transform:scale(.94);transition:opacity .6s,transform .6s;touch-action:none}
+.scene.on{opacity:1;pointer-events:auto;transform:none}
+h2{font-size:clamp(22px,6.4vw,30px);font-weight:900;margin:0 0 8px;text-shadow:0 4px 20px rgba(0,0,0,.35)}
+p{margin:0}
+.sub{font-size:15px;opacity:.85;line-height:1.9}
+.btn{border:0;border-radius:999px;padding:15px 28px;font:700 17px var(--ff);color:#4a0f3c;background:linear-gradient(135deg,#ffe9a8,#ffb3cf);box-shadow:0 8px 26px rgba(255,93,143,.5),inset 0 2px 0 rgba(255,255,255,.7);cursor:pointer;transition:transform .15s;touch-action:manipulation}
+.btn:active{transform:scale(.94)}
+.next{opacity:0;pointer-events:none;transform:translateY(12px);transition:.5s;margin-top:14px}
+.next.show{opacity:1;pointer-events:auto;transform:none;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.07)}}
+@keyframes bob{50%{transform:translateY(-7px)}}
+
+/* ---------- scene 0 : home ---------- */
+.tag{font-size:14px;letter-spacing:.3px;padding:7px 16px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px)}
+.hero{position:relative;width:min(58vw,230px);aspect-ratio:1;margin:16px 0 6px}
+.hero::before{content:"";position:absolute;inset:-22%;border-radius:50%;background:radial-gradient(circle,rgba(255,217,138,.55),transparent 65%);animation:pulse 3s infinite}
+.hero svg{position:relative;width:100%;height:100%;animation:spin 26s linear infinite;filter:drop-shadow(0 10px 22px rgba(0,0,0,.35))}
+@keyframes spin{to{transform:rotate(360deg)}}
+.title{font-size:clamp(42px,14vw,68px);font-weight:900;line-height:1.35;margin:4px 0}
+.w{display:inline-block;margin:0 5px;will-change:transform}
+.w i{display:inline-block;font-style:normal;animation:bob 3.2s ease-in-out infinite;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+.w.g i{background:linear-gradient(90deg,#ffe9a8,#ffb3cf,#ffe9a8);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 4px 14px rgba(255,217,138,.45))}
+.hint{margin:10px 0 18px;font-size:14px;opacity:.8;animation:bob 2.4s infinite}
+
+/* ---------- scene 1 : garden ---------- */
+.garden{display:grid;grid-template-columns:repeat(3,1fr);gap:0 6px;width:100%;max-width:420px}
+.fl{position:relative;height:148px;transform-origin:50% 100%;cursor:pointer;touch-action:none}
+.stem{position:absolute;left:50%;top:62px;bottom:0;width:5px;margin-left:-2.5px;background:linear-gradient(#5ed08b,#1f8a5a);border-radius:4px}
+.leaf{position:absolute;width:28px;height:15px;background:linear-gradient(135deg,#6fe09a,#2a9d62);border-radius:0 100% 0 100%}
+.l1{left:50%;bottom:34px;transform:rotate(-20deg)}
+.l2{right:50%;bottom:56px;transform:scaleX(-1) rotate(-20deg)}
+.head{position:absolute;left:50%;top:16px;width:92px;height:92px;margin-left:-46px;transform:scale(.55);transition:transform .8s cubic-bezier(.3,1.7,.5,1)}
+.head svg{width:100%;height:100%;opacity:0;transition:opacity .35s;filter:drop-shadow(0 6px 10px rgba(0,0,0,.3))}
+.head::after{content:"";position:absolute;inset:18% 22% 14%;border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 35% 30%,#b6f5c4,#2f9e63);transition:opacity .4s;animation:glow 1.8s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 22px 6px rgba(255,217,138,.8)}0%,100%{box-shadow:0 0 6px 1px rgba(255,217,138,.3)}}
+.fl.open .head{transform:scale(1) rotate(30deg)}
+.fl.open .head svg{opacity:1}
+.fl.open .head::after{opacity:0;animation:none}
+.card{margin:6px 0 4px;min-height:92px;width:100%;max-width:380px;padding:14px 16px;border-radius:22px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(10px);font-size:16px;line-height:2;display:flex;align-items:center;justify-content:center}
+.pop-in{animation:popin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes popin{from{opacity:0;transform:scale(.8) translateY(10px)}}
+.cnt{font-size:14px;opacity:.8;margin-top:6px}
+
+/* ---------- scene 2 : tease ---------- */
+.q{font-size:clamp(22px,6.6vw,30px);font-weight:900;line-height:1.7;margin:6px 0}
+#arena{position:relative;width:100%;max-width:380px;height:250px;margin-top:8px}
+#arena .btn{position:absolute;white-space:nowrap}
+#yes{left:50%;top:10px;transform:translateX(-50%) scale(var(--ys,1));transform-origin:50% 0;z-index:2}
+#no{transition:left .32s cubic-bezier(.3,1.5,.5,1),top .32s cubic-bezier(.3,1.5,.5,1);background:linear-gradient(135deg,#e5d5ff,#b9c8ff);box-shadow:0 8px 22px rgba(120,100,255,.4)}
+#tease{min-height:28px;font-size:16px;margin-top:4px}
+
+/* ---------- scene 3 : balloons ---------- */
+#sky{position:relative;flex:1;width:100%;max-width:420px;margin:4px 0}
+.bw{position:absolute;width:72px;transition:transform .25s ease-out}
+.balloon{position:relative;width:66px;height:82px;margin:0 auto;border-radius:50% 50% 48% 48%/55% 55% 45% 45%;background:radial-gradient(circle at 30% 24%,rgba(255,255,255,.75) 0 6%,transparent 15%),var(--c);box-shadow:inset -8px -12px 20px rgba(0,0,0,.2),0 10px 22px rgba(0,0,0,.25);cursor:pointer;animation:sway var(--d,4s) ease-in-out infinite;animation-delay:var(--dl,0s);touch-action:none}
+.balloon::before{content:"";position:absolute;bottom:-7px;left:50%;margin-left:-6px;border:6px solid transparent;border-bottom-color:var(--c);border-top:0;filter:brightness(.85)}
+.balloon::after{content:"";position:absolute;top:100%;left:50%;width:2px;height:46px;background:rgba(255,255,255,.55);margin-top:6px}
+@keyframes sway{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(4deg)}}
+.balloon.pop{animation:none;transform:scale(1.5);opacity:0;transition:.22s}
+#wish{min-height:52px;font-size:19px;font-weight:700;color:var(--gold);text-shadow:0 2px 12px rgba(0,0,0,.4)}
+
+/* ---------- scene 4 : final ---------- */
+#sf,#sb{justify-content:flex-start;overflow-y:auto;touch-action:pan-y}
+/* ---------- scene 4 : bill ---------- */
+.bill{position:relative;width:100%;padding:16px 16px 14px;border-radius:12px 12px 4px 4px;background:#fff8ec;color:#4a2a3a;box-shadow:0 14px 34px rgba(0,0,0,.35);margin:8px 0 10px;background-image:radial-gradient(circle at 50% 0,rgba(0,0,0,.0) 0,transparent 0)}
+.bill::after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:10px;background:radial-gradient(circle at 8px 0,transparent 7px,#fff8ec 8px) 0 0/16px 10px repeat-x}
+.bill h4{margin:0 0 6px;font-size:15px;font-weight:900;color:#a02a55;border-bottom:2px solid #e8c9b3;padding-bottom:6px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed #d9b9a3;font-size:13.5px;text-align:right;opacity:0;transform:translateX(18px);transition:.45s}
+.row.in{opacity:1;transform:none}
+.row b{white-space:nowrap;color:#a02a55}
+.row.void{text-decoration:line-through;opacity:.45}
+.row.free b{color:#1f9d63;animation:popin .5s cubic-bezier(.3,1.6,.5,1)}
+.total{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;font-weight:900;font-size:15px}
+.total b{font-size:19px;color:#d6275e}
+.stamp{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%) rotate(-14deg) scale(2.2);padding:6px 16px;border:4px solid #d6275e;color:#d6275e;font-weight:900;font-size:26px;border-radius:10px;opacity:0;pointer-events:none;transition:.35s cubic-bezier(.3,1.6,.5,1);background:rgba(255,248,236,.7);z-index:2;white-space:nowrap}
+.stamp.show{opacity:.95;transform:translate(-50%,-50%) rotate(-14deg) scale(1)}
+.stamp.ok{border-color:#1f9d63;color:#1f9d63}
+.bar{width:78%;height:10px;border-radius:9px;background:rgba(255,255,255,.2);overflow:hidden;opacity:0;transition:opacity .3s;margin-bottom:6px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffd98a,#ff5d8f);border-radius:9px}
+#bmsg{min-height:50px;font-size:16px;line-height:1.9;margin:4px 0 8px;font-weight:700}
+.shake{animation:shake .5s 2}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-9px) rotate(-1deg)}40%{transform:translateX(9px) rotate(1deg)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
+.qa{position:relative;width:100%;height:120px;display:none}
+.qa.on{display:block}
+.qa .btn{position:absolute;top:34px;white-space:nowrap;padding:13px 26px;transition:left .32s cubic-bezier(.3,1.5,.5,1),top .32s cubic-bezier(.3,1.5,.5,1),transform .15s}
+#qyes{background:linear-gradient(135deg,#e5d5ff,#b9c8ff);box-shadow:0 8px 22px rgba(120,100,255,.4)}
+#bmsg.thx{color:var(--gold);font-size:17px;line-height:2.1;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.bg.party{animation:hue 3s linear infinite}
+@keyframes hue{to{filter:hue-rotate(360deg)}}
+.wrap{margin:auto;display:flex;flex-direction:column;align-items:center;width:100%;max-width:420px;padding:6px 0 10px}
+.heart{width:150px;height:135px;touch-action:none;cursor:pointer;animation:beat 1.3s ease-in-out infinite}
+.heart svg{width:100%;height:100%;filter:drop-shadow(0 10px 22px rgba(255,93,143,.6))}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.1)}30%{transform:scale(1)}45%{transform:scale(1.07)}}
+#hl{font-size:15px;margin:6px 0 12px;color:var(--gold);font-weight:700}
+.letter{width:100%;padding:18px 18px 14px;border-radius:24px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(10px);font-size:15.5px;line-height:2.05;text-align:center}
+.letter h3{margin:0 0 8px;font-size:21px;font-weight:900;color:var(--gold)}
+.letter .hd{margin:10px 0;padding:10px;border-radius:14px;background:rgba(255,217,138,.14);color:var(--gold);font-weight:700}
+.letter .sg{margin-top:8px;font-weight:700;color:var(--pink)}
+.again{margin-top:14px;background:rgba(255,255,255,.16);color:#fff;box-shadow:none;border:1px solid rgba(255,255,255,.35);font-size:15px;padding:11px 22px}
+@media (prefers-reduced-motion:reduce){.blob,.hero svg,.w i,.hero::before{animation:none}}
+</style>
+</head>
+<body>
+<div class="bg"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<canvas id="fx"></canvas>
+<div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<!-- 0 : home -->
+<section class="scene on" id="s0">
+  <div class="tag" id="tag">برای مامان مهربونم 💌</div>
+  <div class="hero" id="hero"></div>
+  <div class="title">
+    <span class="w"><i>روز</i></span><span class="w"><i style="animation-delay:-.6s">مادر</i></span><br>
+    <span class="w g"><i style="animation-delay:-1.2s">مبارک</i></span>
+  </div>
+  <p class="sub">و میلاد بانوی نور، حضرت فاطمه زهرا (سلام‌الله‌علیها) 🌹</p>
+  <p class="hint">انگشتت رو روی صفحه بکش ✨</p>
+  <button class="btn" id="start">باز کردن هدیه 🎁</button>
+</section>
+
+<!-- 1 : garden -->
+<section class="scene" id="s1">
+  <h2>باغچه‌ی مامان 🌷</h2>
+  <p class="sub">روی غنچه‌ها بزن تا باز بشن</p>
+  <div class="garden" id="garden"></div>
+  <div class="card" id="gmsg"></div>
+  <div class="cnt" id="gcount"></div>
+  <button class="btn next" id="gnext">برو مرحله‌ی بعد 🎈</button>
+</section>
+
+<!-- 2 : tease -->
+<section class="scene" id="s2">
+  <h2>یه سوال خیلی مهم! 🧐</h2>
+  <p class="q">مامان جون، می‌دونی چقدر دوستت دارم؟</p>
+  <div id="arena">
+    <button class="btn" id="yes">از کل دنیا بیشتر 💖</button>
+    <button class="btn" id="no">نمی‌دونم 🤷‍♀️</button>
+  </div>
+  <p id="tease"></p>
+  <button class="btn next" id="tnext">ادامه بده 🎉</button>
+</section>
+
+<!-- 3 : balloons -->
+<section class="scene" id="s3">
+  <h2>بادکنک‌های آرزو 🎈</h2>
+  <p class="sub" id="bcount"></p>
+  <div id="sky"></div>
+  <div id="wish"></div>
+  <button class="btn next" id="bnext">یه حساب‌وکتاب مونده 🧾</button>
+</section>
+
+<!-- 4 : bill -->
+<section class="scene" id="sb">
+  <div class="wrap">
+    <h2>قبض مهربونی 🧾</h2>
+    <p class="sub">حساب‌وکتاب من با مامان</p>
+    <div class="bill" id="bill">
+      <div class="stamp" id="stamp"></div>
+      <h4>صورت‌حساب بدهی‌های من به مامان</h4>
+      <div id="rows"></div>
+      <div class="total"><span id="totl">جمع بدهی من:</span><b id="tot">۰</b></div>
+    </div>
+    <div class="bar" id="barw"><i id="barf"></i></div>
+    <p id="bmsg"></p>
+    <div class="qa" id="qa"><button class="btn" id="qno">نه 🙈</button><button class="btn" id="qyes">آره 😏</button></div>
+    <button class="btn" id="pay">پرداخت می‌کنم 💳</button>
+    <button class="btn next" id="pnext">هدیه‌ی آخر 💝</button>
+  </div>
+</section>
+
+<!-- 5 : final -->
+<section class="scene" id="sf">
+  <div class="wrap">
+    <div class="heart" id="hug">
+      <svg viewBox="0 0 100 90">
+        <defs>
+          <clipPath id="hc"><path d="M50 85C10 55 0 35 0 22C0 8 12 0 25 0C37 0 46 7 50 16C54 7 63 0 75 0C88 0 100 8 100 22C100 35 90 55 50 85Z"/></clipPath>
+          <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb3cf"/><stop offset="1" stop-color="#ff3d77"/></linearGradient>
+        </defs>
+        <path d="M50 85C10 55 0 35 0 22C0 8 12 0 25 0C37 0 46 7 50 16C54 7 63 0 75 0C88 0 100 8 100 22C100 35 90 55 50 85Z" fill="rgba(255,255,255,.14)" stroke="#ffd98a" stroke-width="2"/>
+        <rect id="hf" x="0" y="90" width="100" height="95" fill="url(#hg)" clip-path="url(#hc)"/>
+      </svg>
+    </div>
+    <div id="hl">قلب رو نگه دار تا بغلش کنی 🤗</div>
+    <div class="letter">
+      <h3>میلاد بانوی دو عالم مبارک 🌹</h3>
+      حضرت فاطمه زهرا (س) الگوی مهربانی، صبر و عشق بودن؛ و هر مادری که با فداکاری و دلسوزی خونه رو روشن نگه می‌داره، رد قشنگی از همین نور رو داره.
+      <div class="hd">«فاطمه پاره‌ی تن من است.» — پیامبر اکرم (ص)</div>
+      مامان، ممنونم بابت شب‌هایی که بیدار موندی، دعاهایی که پشت سرم کردی و بغل‌هایی که جای هر حرفی رو پر کرد.
+      دوستت دارم، از همه‌ی کاغذ رنگی‌های دنیا بیشتر 💐
+      <div class="sg" id="sig"></div>
+    </div>
+    <button class="btn again" id="again">دوباره از اول 🔁</button>
+  </div>
+</section>
+
+<script>
+/* ===== تنظیمات شخصی‌سازی ===== */
+const MOM = "";      // مثلا: "مامان زهرا"  (خالی = «مامان مهربونم»)
+const SENDER = "";   // مثلا: "پسر گلت، علی"  (خالی = «همیشه دوستدار تو»)
+
+const $=id=>document.getElementById(id);
+const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const pick=a=>a[Math.random()*a.length|0];
+const COLORS=['#ff5d8f','#ffd98a','#7fe3c8','#8ec5ff','#ffb3cf','#c79bff','#ff9f68','#ffffff'];
+const buzz=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(e){}};
+$('tag').textContent='برای '+(MOM||'مامان مهربونم')+' 💌';
+$('sig').textContent=SENDER?('با عشق، '+SENDER+' 💞'):'همیشه دوستدار تو 💞';
+
+/* ===== موتور ذرات ===== */
+const cv=$('fx'),c=cv.getContext('2d');let W,H;
+function rs(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0)}
+addEventListener('resize',rs);rs();
+const ptr={x:-999,y:-999,vx:0,vy:0};
+let P=[];const amb=[];
+function mkAmb(top){const vy=rnd(.3,.8);return{x:rnd(0,W),y:top?-20:rnd(0,H),vx:rnd(-.2,.2),vy,by:vy,s:rnd(6,13),r:rnd(0,6.28),vr:rnd(-.02,.02),col:pick(['#ffb3cf','#ff5d8f','#ffd98a','#fff','#c79bff']),sh:Math.random()<.4?'h':'p',a:rnd(.35,.7)}}
+for(let i=0;i<30;i++)amb.push(mkAmb());
+function hrt(s){c.beginPath();c.moveTo(0,s*.8);c.bezierCurveTo(-s*1.3,-s*.1,-s*.6,-s*1.1,0,-s*.35);c.bezierCurveTo(s*.6,-s*1.1,s*1.3,-s*.1,0,s*.8);c.fill()}
+function draw(p){
+  c.save();c.translate(p.x,p.y);c.rotate(p.r);c.fillStyle=p.col;c.globalAlpha=p.al!==undefined?p.al:p.a;const s=p.s;
+  if(p.sh==='h')hrt(s);
+  else if(p.sh==='p'){c.beginPath();c.ellipse(0,0,s*.55,s,0,0,6.283);c.fill()}
+  else if(p.sh==='r'){c.scale(1,Math.cos(p.fl));c.fillRect(-s/2,-s/3,s,s*.66)}
+  else if(p.sh==='c'){c.beginPath();c.arc(0,0,s*.4,0,6.283);c.fill()}
+  else if(p.sh==='e'){c.font=(s*2)+'px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(p.e,0,0)}
+  else{c.beginPath();c.moveTo(0,-s);c.quadraticCurveTo(0,0,s,0);c.quadraticCurveTo(0,0,0,s);c.quadraticCurveTo(0,0,-s,0);c.quadraticCurveTo(0,0,0,-s);c.fill()}
+  c.restore();
+}
+function push(p,k){
+  const dx=p.x-ptr.x,dy=p.y-ptr.y,d=Math.hypot(dx,dy);
+  if(d<130&&d>.1){const f=1-d/130;p.vx+=dx/d*f*1.1*k+ptr.vx*.02*f*k;p.vy+=dy/d*f*1.1*k+ptr.vy*.02*f*k}
+}
+function burst(x,y,n=40,pw=1,cols=COLORS){
+  for(let i=0;i<n;i++){const a=rnd(0,6.283),sp=rnd(3,11)*pw;
+    P.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-3,s:rnd(7,13),r:rnd(0,6.28),vr:rnd(-.3,.3),fl:rnd(0,6.28),vf:rnd(.1,.35),col:pick(cols),sh:pick(['r','r','r','c','h','s']),g:.18,dr:.985,life:rnd(110,200),a:1})}
+  if(P.length>650)P.splice(0,P.length-650);
+}
+let rainT=null;
+function rain(sec=2.5){
+  clearInterval(rainT);const end=performance.now()+sec*1000;
+  rainT=setInterval(()=>{
+    for(let i=0;i<3;i++)P.push({x:rnd(0,W),y:-12,vx:rnd(-1,1),vy:rnd(2,4),s:rnd(7,12),r:rnd(0,6.28),vr:rnd(-.2,.2),fl:rnd(0,6.28),vf:rnd(.1,.3),col:pick(COLORS),sh:pick(['r','r','r','c','h']),g:.05,dr:.99,life:320,a:1});
+    if(P.length>650)P.splice(0,P.length-650);
+    if(performance.now()>end)clearInterval(rainT);
+  },60);
+}
+function trail(x,y){P.push({x:x+rnd(-6,6),y:y+rnd(-6,6),vx:rnd(-.6,.6),vy:rnd(-1.2,-.2),s:rnd(5,10),r:rnd(0,6),vr:rnd(-.1,.1),fl:0,vf:0,col:pick(COLORS),sh:pick(['h','s','s','p']),g:.01,dr:.97,life:rnd(35,60),a:.95,np:1})}
+
+let lx=0,ly=0;
+addEventListener('pointermove',e=>{
+  if(ptr.x<-900){ptr.vx=0;ptr.vy=0}else{ptr.vx=e.clientX-ptr.x;ptr.vy=e.clientY-ptr.y}
+  ptr.x=e.clientX;ptr.y=e.clientY;
+  if(Math.hypot(ptr.x-lx,ptr.y-ly)>16){lx=ptr.x;ly=ptr.y;trail(lx,ly)}
+  proximity();
+},{passive:true});
+addEventListener('pointerdown',e=>{ptr.x=e.clientX;ptr.y=e.clientY;ptr.vx=ptr.vy=0;lx=ptr.x;ly=ptr.y;burst(e.clientX,e.clientY,9,.45,['#ff5d8f','#ffd98a','#ffb3cf'])},{passive:true});
+const endPtr=e=>{if(e.pointerType!=='mouse'){ptr.x=ptr.y=-999}};
+addEventListener('pointerup',endPtr);addEventListener('pointercancel',endPtr);
+
+/* ===== گل ===== */
+let gid=0;
+function flower(a,b,n=8){
+  const id='g'+(gid++);
+  let s=`<svg viewBox="0 0 100 100"><defs><radialGradient id="${id}" cx="50%" cy="15%" r="85%"><stop offset="0" stop-color="${b}"/><stop offset="1" stop-color="${a}"/></radialGradient></defs>`;
+  for(let i=0;i<n;i++)s+=`<ellipse cx="50" cy="27" rx="13" ry="24" fill="url(#${id})" transform="rotate(${i*360/n} 50 50)"/>`;
+  for(let i=0;i<n;i++)s+=`<ellipse cx="50" cy="36" rx="8" ry="15" fill="${b}" opacity=".85" transform="rotate(${(i+.5)*360/n} 50 50)"/>`;
+  return s+`<circle cx="50" cy="50" r="9" fill="#ffd98a"/><circle cx="50" cy="50" r="4.5" fill="#ff9f68"/></svg>`;
+}
+$('hero').innerHTML=flower('#ff5d8f','#ffd6e6',12);
+
+/* ===== مدیریت صحنه‌ها ===== */
+const S=[...document.querySelectorAll('.scene')],dots=[...document.querySelectorAll('.dots i')];
+let cur=0;
+function go(n){
+  cur=n;S.forEach((s,i)=>s.classList.toggle('on',i===n));dots.forEach((d,i)=>d.classList.toggle('on',i===n));
+  if(n===4)enterBill();
+  if(n===5){setTimeout(()=>{burst(W/2,H*.3,70,1.2);rain(3)},350)}
+  if(n===3)setTimeout(()=>$('bcount').textContent='روی بادکنک‌ها بزن؛ هر کدوم یه آرزوئه 🎈',100);
+}
+dots[0].classList.add('on');
+$('start').onclick=e=>{burst(e.clientX||W/2,e.clientY||H*.8,60,1.1);buzz(30);setTimeout(()=>go(1),350)};
+$('gnext').onclick=()=>go(2);
+$('tnext').onclick=()=>go(3);
+$('bnext').onclick=()=>go(4);
+
+/* ===== صحنه ۱ : باغچه ===== */
+const MSG=['مامان، تو اولین جایی هستی که دلم بهش پناه می‌بره 🏡','دعاهای تو قشنگ‌ترین سپر زندگی منه 🤲','هر چی از مهربونی بلدم، از تو یاد گرفتم 💗','بغل تو بهترین جای دنیاست 🤗','خنده‌ی تو، روشن‌ترین چراغ خونه‌ست 😊','نگرانی‌هات رو هم دوست دارم؛ چون از عشقه 🥹'];
+const FC=[['#ff5d8f','#ffb3cf'],['#ffd98a','#ff9f68'],['#c79bff','#ffb3cf'],['#7fe3c8','#8ec5ff'],['#ff7aa8','#ffd98a'],['#ffffff','#ffb3cf']];
+let opened=0;
+function say(el,t){el.textContent=t;el.classList.remove('pop-in');void el.offsetWidth;el.classList.add('pop-in')}
+function buildGarden(){
+  const g=$('garden');g.innerHTML='';opened=0;
+  $('gcount').textContent='۰ از ۶ گل باز شده';$('gmsg').textContent='انگشتت رو نزدیک گل‌ها ببر؛ بهت تعظیم می‌کنن 🌱';$('gnext').classList.remove('show');
+  MSG.forEach((m,i)=>{
+    const f=document.createElement('div');f.className='fl';f._a=0;
+    f.innerHTML=`<div class="stem"></div><div class="leaf l1"></div><div class="leaf l2"></div><div class="head">${flower(FC[i][0],FC[i][1],i%2?9:8)}</div>`;
+    f.addEventListener('pointerdown',()=>{
+      if(f.classList.contains('open'))return;
+      f.classList.add('open');opened++;buzz(25);
+      const r=f.querySelector('.head').getBoundingClientRect();
+      burst(r.left+r.width/2,r.top+r.height/2,28,.8,FC[i].concat(['#ffd98a','#fff']));
+      say($('gmsg'),m);$('gcount').textContent=fa(opened)+' از ۶ گل باز شده';
+      if(opened===6){setTimeout(()=>{say($('gmsg'),'همه‌ی گل‌ها باز شدن؛ درست مثل لبخندت 🌷');rain(2.2);$('gnext').classList.add('show')},1400)}
+    });
+    g.appendChild(f);
+  });
+}
+
+/* ===== صحنه ۲ : سر به سر گذاشتن ===== */
+const yes=$('yes'),no=$('no'),arena=$('arena');
+const TS=['','هی! کجا می‌ری؟ 😏','نمی‌خوای بگیریش؟ 🙈','فرار کرد! 😂','دوباره فرار! 🏃','داره خسته می‌شه 😅','یه بار دیگه امتحان کن 😜','آخرین شانس!'];
+let dodges=0,give=false,answered=false,lastD=0;
+function placeNo(x,y){no.style.left=x+'px';no.style.top=y+'px'}
+function resetTease(){
+  dodges=0;give=false;answered=false;
+  yes.textContent='از کل دنیا بیشتر 💖';no.textContent='نمی‌دونم 🤷‍♀️';yes.style.setProperty('--ys',1);
+  $('tease').textContent='';$('tnext').classList.remove('show');
+  placeNo((arena.clientWidth-no.offsetWidth)/2,150);
+}
+function dodge(){
+  if(give||answered)return;
+  dodges++;buzz(15);
+  if(dodges>=8){give=true;no.textContent='باشه، تسلیم شدم 🏳️';$('tease').textContent='بالاخره گرفتیش! 😂';return}
+  const w=no.offsetWidth,h=no.offsetHeight,ar=arena.getBoundingClientRect();
+  const ox=parseFloat(no.style.left)||0,oy=parseFloat(no.style.top)||0;let x,y,t=0;
+  do{x=rnd(0,arena.clientWidth-w);y=rnd(84,arena.clientHeight-h);t++}
+  while(t<14&&(Math.hypot(x-ox,y-oy)<110||Math.hypot(ar.left+x+w/2-ptr.x,ar.top+y+h/2-ptr.y)<110));
+  placeNo(x,y);
+  yes.style.setProperty('--ys',Math.min(1+dodges*.07,1.5));
+  $('tease').textContent=TS[dodges]||'';
+}
+function proximity(){
+  if(cur===4&&qaOn){
+    const r=$('qyes').getBoundingClientRect();
+    if(Math.hypot(ptr.x-(r.left+r.width/2),ptr.y-(r.top+r.height/2))<62&&performance.now()-lastQ>320){lastQ=performance.now();qdodge()}
+    return;
+  }
+  if(cur!==2||give||answered)return;
+  const r=no.getBoundingClientRect(),d=Math.hypot(ptr.x-(r.left+r.width/2),ptr.y-(r.top+r.height/2));
+  if(d<64&&performance.now()-lastD>380){lastD=performance.now();dodge()}
+}
+function answer(){
+  if(answered)return;answered=true;
+  const r=yes.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,90,1.3);rain(2.5);buzz([40,40,60]);
+  yes.textContent='💖 بی‌نهایت! 💖';no.style.opacity=0;no.style.pointerEvents='none';
+  say($('tease'),'می‌دونستم! جواب همیشه یکیه: بی‌نهایت 😍');
+  $('tnext').classList.add('show');
+}
+yes.addEventListener('click',answer);
+no.addEventListener('pointerdown',e=>{if(!give){e.preventDefault();dodge()}});
+no.addEventListener('click',()=>{if(give)answer()});
+
+/* ===== صحنه ۳ : بادکنک‌ها ===== */
+const WISH=[['سلامتی همیشگی 🌿','#ff5d8f'],['آرامش دل 🕊️','#6fa8ff'],['خنده‌هایی که تموم نشن 😄','#f5b942'],['لحظه‌های پر از عشق ❤️','#a56bff'],['آرزوهات به حقیقت برسه ✨','#2ec9a0'],['عمری پر از نور و برکت 🌙','#ff8a4c']];
+const BPOS=[[6,3],[37,0],[68,5],[16,46],[46,44],[72,50]];
+let popped=0;
+function buildBalloons(){
+  const sky=$('sky');sky.innerHTML='';popped=0;$('wish').textContent='';$('bnext').classList.remove('show');
+  WISH.forEach((w,i)=>{
+    const bw=document.createElement('div');bw.className='bw';bw.style.left=BPOS[i][0]+'%';bw.style.top=BPOS[i][1]+'%';bw._tx=0;bw._ty=0;
+    const b=document.createElement('div');b.className='balloon';b.style.setProperty('--c',w[1]);b.style.setProperty('--d',(3.4+i*.35)+'s');b.style.setProperty('--dl',(-i*.7)+'s');
+    b.addEventListener('pointerdown',()=>{
+      if(b.classList.contains('pop'))return;
+      b.classList.add('pop');popped++;buzz(30);
+      const r=b.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,45,1,[w[1],'#ffd98a','#fff','#ffb3cf']);
+      say($('wish'),w[0]);$('bcount').textContent=fa(popped)+' از ۶ آرزو';
+      setTimeout(()=>{bw.style.visibility='hidden';bw.style.pointerEvents='none'},240);
+      if(popped===6)setTimeout(()=>{rain(3);$('bnext').classList.add('show')},700);
+    });
+    bw.appendChild(b);sky.appendChild(bw);
+  });
+}
+
+/* ===== صحنه ۴ : قبض مهربونی ===== */
+const BILL=[['۹ ماه اجاره‌ی بدون قرارداد 🤰',9000000],['شب‌بیداری و لالایی 🌙',3650000],['غذاهای «بخور لاغر شدی» 🍲',12000000],['دعای پشت سر 🤲',null],['نگرانی وقتی دیر رسیدم 📞',999000],['بغل‌های مجانی 🤗',15000000]];
+const fmt=n=>fa(n.toLocaleString('en-US')).replace(/,/g,'٬');
+let bt=[],payStage=0;
+const later=(fn,ms)=>bt.push(setTimeout(fn,ms));
+const payBtn=$('pay');
+function countTo(a,b){
+  const t0=performance.now();
+  (function st(n){const k=Math.max(0,Math.min(1,(n-t0)/600));$('tot').textContent=fmt(Math.round(a+(b-a)*k))+' ت';if(k<1)requestAnimationFrame(st)})(t0);
+}
+function setStamp(t,ok){const s=$('stamp');s.className='stamp';s.textContent=t;void s.offsetWidth;s.className='stamp show'+(ok?' ok':'')}
+function shakeBill(){const b=$('bill');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake')}
+function emojiRain(list,sec){
+  const end=performance.now()+sec*1000;
+  const t=setInterval(()=>{
+    for(let i=0;i<2;i++)P.push({x:rnd(0,W),y:-20,vx:rnd(-1,1),vy:rnd(2,4),s:rnd(9,14),r:rnd(-.5,.5),vr:rnd(-.05,.05),fl:0,vf:0,col:'#fff',sh:'e',e:pick(list),g:.05,dr:.99,life:300,a:1});
+    if(P.length>650)P.splice(0,P.length-650);
+    if(performance.now()>end)clearInterval(t);
+  },90);
+}
+function resetBill(){
+  bt.forEach(clearTimeout);bt=[];payStage=0;
+  $('rows').innerHTML='';$('tot').textContent='۰';$('totl').textContent='جمع بدهی من:';
+  $('stamp').className='stamp';$('stamp').textContent='';$('bmsg').textContent='';
+  $('barw').style.opacity=0;$('barf').style.transition='none';$('barf').style.width='0';
+  payBtn.textContent='پرداخت می‌کنم 💳';payBtn.style.display='';payBtn.disabled=true;
+  $('pnext').classList.remove('show');$('bill').classList.remove('shake');
+  document.querySelector('.bg').classList.remove('party');
+  $('qa').classList.remove('on');qaOn=false;$('bmsg').classList.remove('thx');
+}
+function enterBill(){
+  resetBill();let sum=0;
+  BILL.forEach((r,i)=>later(()=>{
+    const d=document.createElement('div');d.className='row';
+    d.innerHTML=`<span>${r[0]}</span><b>${r[1]==null?'بی‌نهایت ✨':fmt(r[1])+' ت'}</b>`;
+    $('rows').appendChild(d);requestAnimationFrame(()=>d.classList.add('in'));buzz(10);
+    if(r[1]){const from=sum;sum+=r[1];countTo(from,sum)}
+  },500+i*650));
+  later(()=>{$('tot').textContent=fmt(sum)+' ت + ∞';say($('bmsg'),'بدهی من به مامان از این حرف‌ها هم بیشتره 😅 بزن حسابش کنم');payBtn.disabled=false},500+BILL.length*650+400);
+}
+let qaOn=false,qd=0,lastQ=0;
+const qy=$('qyes'),qn=$('qno'),qa=$('qa');
+const QT=['','هی! کجا؟ 😏','می‌خوای بگیریش؟ نمی‌شه 🙈','«آره» خجالت کشید و فرار کرد 😂','بیخیال، همین «نه» رو بزن 😜'];
+const THANKS='مادر یعنی کرامت؛ بی‌منت می‌بخشه و بی‌چشمداشت دوست داره. بهشت زیر پای مادرانه و هیچ حساب‌وکتابی قد یه نگاه مهربونش نمی‌شه. مامان، ممنونم که هستی 🌹';
+function qPlace(el,x,y){el.style.left=x+'px';el.style.top=y+'px'}
+function showQA(){
+  qa.classList.add('on');qaOn=true;qd=0;
+  const A=qa.clientWidth;qPlace(qn,A*.06,34);qPlace(qy,A*.52,34);
+}
+function qdodge(){
+  if(!qaOn)return;qd++;buzz(15);
+  const w=qy.offsetWidth,h=qy.offsetHeight,A=qa.clientWidth,Hh=qa.clientHeight;
+  const ox=parseFloat(qy.style.left)||0,oy=parseFloat(qy.style.top)||0;
+  const nx=parseFloat(qn.style.left)||0,ny=parseFloat(qn.style.top)||0;
+  const ar=qa.getBoundingClientRect();let x,y,t=0;
+  do{x=rnd(0,A-w);y=rnd(0,Hh-h);t++}
+  while(t<16&&(Math.hypot(x-ox,y-oy)<90||Math.hypot(x-nx,y-ny)<qn.offsetWidth||Math.hypot(ar.left+x+w/2-ptr.x,ar.top+y+h/2-ptr.y)<100));
+  qPlace(qy,x,y);
+  say($('bmsg'),QT[Math.min(qd,QT.length-1)]);
+}
+qy.addEventListener('pointerdown',e=>{e.preventDefault();qdodge()});
+qy.addEventListener('click',qdodge);
+qn.addEventListener('click',()=>{
+  if(!qaOn)return;qaOn=false;qa.classList.remove('on');
+  say($('bmsg'),'یه لحظه… دارم همه‌ی بدهی‌ها رو رایگان می‌کنم 🎁');
+  const rows=[...document.querySelectorAll('.row')];
+  rows.forEach((r,k)=>later(()=>{
+    const b=r.querySelector('b');b.textContent='رایگان 🎁';r.classList.add('free');buzz(12);
+    const q=b.getBoundingClientRect();burst(q.left+q.width/2,q.top+q.height/2,10,.5,['#7fe3c8','#ffd98a','#fff']);
+  },500+k*380));
+  const T=500+rows.length*380+300;
+  later(()=>{
+    $('totl').textContent='بدهی من:';$('tot').textContent='همه‌اش رایگان 💖';
+    setStamp('بخشیده شد 💖',true);document.querySelector('.bg').classList.add('party');
+    say($('bmsg'),THANKS);$('bmsg').classList.add('thx');
+    emojiRain(['🌹','💖','🌷','💐','✨'],4);burst(W/2,H*.4,90,1.3);buzz([40,40,40,40,100]);
+  },T);
+  later(()=>$('pnext').classList.add('show'),T+1800);
+});
+payBtn.addEventListener('click',()=>{
+  if(payStage!==0)return;
+  payStage=1;payBtn.disabled=true;payBtn.textContent='در حال پرداخت… ⏳';
+  $('barw').style.opacity=1;$('barf').style.transition='width 2.4s ease-out';$('barf').style.width='99%';
+  say($('bmsg'),'در حال اتصال به بانک مهربونی 🏦');
+  later(()=>{
+    say($('bmsg'),'⚠️ خطا: ظرفیت دریافت محبت مامان تکمیل است!');
+    shakeBill();setStamp('تسویه نشد ❌',false);buzz([80,40,80]);
+    burst(W/2,H*.4,40,.9,['#ff3d5a','#ffb3cf','#fff']);
+  },3000);
+  later(()=>{
+    $('stamp').className='stamp';
+    say($('bmsg'),'خب… پرداخت نشد 🤔 یعنی می‌خوای بدهیم رو ازم بگیری؟');
+    payBtn.style.display='none';showQA();
+  },4800);
+});
+$('pnext').onclick=()=>go(5);
+
+/* ===== صحنه ۵ : بغل ===== */
+let hp=0,holding=false,hugged=false;
+const hug=$('hug');
+hug.addEventListener('pointerdown',e=>{e.preventDefault();holding=true});
+['pointerup','pointercancel','pointerleave'].forEach(ev=>hug.addEventListener(ev,()=>holding=false));
+function hugStep(dt){
+  if(hugged)return;
+  hp=Math.max(0,Math.min(1,hp+(holding?dt/1500:-dt/1100)));
+  $('hf').setAttribute('y',90-90*hp);
+  if(holding&&hp<1)$('hl').textContent='داری بغلش می‌کنی… '+fa(Math.round(hp*100))+'٪';
+  else if(!holding&&hp===0)$('hl').textContent='قلب رو نگه دار تا بغلش کنی 🤗';
+  if(hp>=1){hugged=true;$('hl').textContent='بغل شد! محکم محکم 🤗💞';burst(W/2,H*.3,120,1.5);rain(3.5);buzz([60,40,60,40,120])}
+}
+$('again').onclick=()=>{hp=0;hugged=false;$('hf').setAttribute('y',90);$('hl').textContent='قلب رو نگه دار تا بغلش کنی 🤗';buildGarden();buildBalloons();resetTease();resetBill();go(0)};
+
+/* ===== حلقه‌ی اصلی ===== */
+const words=[...document.querySelectorAll('.w')],hero=$('hero');
+let hx=0,hy=0,last=performance.now();
+function loop(now){
+  const dt=Math.min(now-last,50);last=now;
+  c.clearRect(0,0,W,H);
+  ptr.vx*=.8;ptr.vy*=.8;
+  for(const p of amb){
+    push(p,1);p.vx*=.97;p.vy+=(p.by-p.vy)*.03;
+    p.x+=p.vx+Math.sin(p.y/50+p.r)*.3;p.y+=p.vy;p.r+=p.vr;
+    if(p.y>H+20){Object.assign(p,mkAmb(true))}
+    if(p.x<-20)p.x=W+20;if(p.x>W+20)p.x=-20;
+    draw(p);
+  }
+  for(let i=P.length-1;i>=0;i--){
+    const p=P[i];
+    p.vx*=p.dr;p.vy=p.vy*p.dr+p.g;
+    if(!p.np)push(p,1.2);
+    p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;p.fl+=p.vf;p.life--;
+    p.al=Math.max(0,Math.min(1,p.life/30))*(p.a>.9?1:p.a);
+    if(p.life<=0||p.y>H+30){P.splice(i,1);continue}
+    draw(p);
+  }
+  if(cur===0){
+    const on=ptr.x>-900;
+    hx+=((on?(ptr.x-W/2)/W*34:0)-hx)*.1;hy+=((on?(ptr.y-H/2)/H*34:0)-hy)*.1;
+    hero.style.transform=`translate(${hx}px,${hy}px) scale(${1+Math.hypot(hx,hy)/300})`;
+    for(const w of words){
+      const r=w.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+      const k=on?Math.max(0,1-Math.hypot(ptr.x-cx,ptr.y-cy)/170):0;
+      w.style.transform=k?`translateY(${-k*16}px) scale(${1+k*.3}) rotate(${(ptr.x-cx)/45*k}deg)`:'';
+      w.style.filter=k?`drop-shadow(0 0 ${k*18}px #ffd98a)`:'';
+    }
+  }
+  if(cur===1){
+    for(const f of document.querySelectorAll('.fl')){
+      const r=f.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.bottom;
+      const near=ptr.x>-900&&Math.hypot(ptr.x-cx,ptr.y-(cy-70))<210;
+      const tgt=near?Math.max(-22,Math.min(22,(ptr.x-cx)/6)):0;
+      f._a+=(tgt-f._a)*.15;f.style.transform=`rotate(${f._a.toFixed(2)}deg)`;
+    }
+  }
+  if(cur===3){
+    for(const bw of document.querySelectorAll('.bw')){
+      const r=bw.getBoundingClientRect(),bx=r.left+r.width/2-bw._tx,by=r.top+r.height/2-bw._ty;
+      const dx=bx-ptr.x,dy=by-ptr.y,d=Math.hypot(dx,dy);
+      if(ptr.x>-900&&d<120&&d>1){const k=(120-d)*.45;bw._tx=dx/d*k;bw._ty=dy/d*k}else{bw._tx=0;bw._ty=0}
+      bw.style.transform=`translate(${bw._tx.toFixed(1)}px,${bw._ty.toFixed(1)}px)`;
+    }
+  }
+  if(cur===5)hugStep(dt);
+  requestAnimationFrame(loop);
+}
+buildGarden();buildBalloons();resetTease();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(resetTease);
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>
